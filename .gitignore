@@ -3,10 +3,13 @@
 .env.*.local
 
 node_modules/
+.npm-cache/
 .next/
 out/
 
 coverage/
+*.tsbuildinfo
+data/cache/
 
 *.db
 *.sqlite
